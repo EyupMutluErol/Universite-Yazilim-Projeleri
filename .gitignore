@@ -1,0 +1,8 @@
+# Derleme çıktıları ve IDE dosyaları
+bin/
+obj/
+.vs/
+packages/
+*.o
+*.exe
+*.user
